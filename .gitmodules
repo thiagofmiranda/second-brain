@@ -1,3 +1,6 @@
 [submodule "second-brain-vault-template"]
 	path = second-brain-vault-template
 	url = https://github.com/thiagofmiranda/second-brain-vault-template.git
+[submodule "second-brain-infra"]
+	path = second-brain-infra
+	url = https://github.com/thiagofmiranda/second-brain-infra.git
